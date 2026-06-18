@@ -1,7 +1,7 @@
 ﻿import keyword
 import string
 
-name = input()
+name = input("Enter var name: ")
 
 reserved = keyword.kwlist
 
